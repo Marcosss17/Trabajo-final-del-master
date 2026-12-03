@@ -183,7 +183,7 @@ Trabajo-final-del-master/
 
 ---
 
-## ▶Instalación y ejecución
+## Instalación y ejecución
 
 ### 1. Clonar el repositorio
 
